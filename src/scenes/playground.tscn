@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://cvu0merex3m3g"]
+
+[ext_resource type="Texture2D" uid="uid://cs5c2g0fm2stt" path="res://icon.svg" id="1_qchbg"]
+[ext_resource type="PackedScene" uid="uid://dr3qo8vh6yn67" path="res://scenes/tank.tscn" id="2_kddj0"]
+[ext_resource type="PackedScene" uid="uid://dl850rmyl86u5" path="res://scenes/standstill_tank.tscn" id="3_kddj0"]
+
+[node name="playground" type="Node2D" unique_id=1178429710]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=854349321]
+position = Vector2(300, 58)
+texture = ExtResource("1_qchbg")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1241690158]
+position = Vector2(-215, 247)
+texture = ExtResource("1_qchbg")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1862046091]
+position = Vector2(-362, -99)
+texture = ExtResource("1_qchbg")
+
+[node name="CharacterBody2D" parent="." unique_id=1401195675 instance=ExtResource("2_kddj0")]
+scale = Vector2(2, 2)
+tank_type = 1
+
+[node name="standstill_tank" parent="." unique_id=1816404068 instance=ExtResource("3_kddj0")]
+position = Vector2(177, -47)
+scale = Vector2(2, 2)

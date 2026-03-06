@@ -1,0 +1,57 @@
+[gd_scene format=3 uid="uid://dl850rmyl86u5"]
+
+[ext_resource type="PackedScene" uid="uid://dr3qo8vh6yn67" path="res://scenes/tank.tscn" id="1_172f8"]
+[ext_resource type="Script" uid="uid://ck2oyql56k8cm" path="res://scripts/standstill_tank.gd" id="1_yh63i"]
+[ext_resource type="Texture2D" uid="uid://c1tut86kg5luj" path="res://sprites/standstill_turret.png" id="3_dmfq7"]
+[ext_resource type="Shader" uid="uid://jsi6ylsi4men" path="res://shaders/grayscale.gdshader" id="4_rocme"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_dmfq7"]
+radius = 17.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_yephd"]
+shader = ExtResource("4_rocme")
+shader_parameter/weighted = true
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_rocme"]
+radius = 21.0
+
+[node name="standstill_tank" type="Node2D" unique_id=1816404068]
+script = ExtResource("1_yh63i")
+
+[node name="CharacterBody2D" parent="." unique_id=1401195675 instance=ExtResource("1_172f8")]
+disable_mode = 1
+safe_margin = 0.001
+tank_type = 2
+
+[node name="tank_base" parent="CharacterBody2D" index="0" unique_id=1082465409]
+texture = ExtResource("3_dmfq7")
+
+[node name="tank_collision" parent="CharacterBody2D" index="1" unique_id=1592687736]
+shape = SubResource("CircleShape2D_dmfq7")
+
+[node name="barrel_sprite" parent="CharacterBody2D/barrel" parent_id_path=PackedInt32Array(1401195675, 718137680) index="0" unique_id=857378896]
+material = SubResource("ShaderMaterial_yephd")
+
+[node name="Area2D" type="Area2D" parent="CharacterBody2D/barrel" parent_id_path=PackedInt32Array(1401195675, 718137680) index="2" unique_id=2079479441]
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="CharacterBody2D/barrel/Area2D" unique_id=2062778567]
+build_mode = 1
+polygon = PackedVector2Array(0, 0, 20, -100, -20, -100)
+
+[node name="RayCast2D" type="RayCast2D" parent="CharacterBody2D/barrel" parent_id_path=PackedInt32Array(1401195675, 718137680) index="3" unique_id=120185313]
+target_position = Vector2(0, -300)
+
+[node name="hurtbox" parent="CharacterBody2D" index="4" unique_id=409468714]
+collision_layer = 4
+
+[node name="CollisionShape2D" parent="CharacterBody2D/hurtbox" index="0" unique_id=16260305]
+shape = SubResource("CircleShape2D_rocme")
+
+[node name="rotate_switch_timer" type="Timer" parent="." unique_id=190371103]
+
+[connection signal="body_entered" from="CharacterBody2D/barrel/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="body_exited" from="CharacterBody2D/barrel/Area2D" to="." method="_on_area_2d_body_exited"]
+[connection signal="body_entered" from="CharacterBody2D/hurtbox" to="." method="_on_hurtbox_body_entered"]
+[connection signal="timeout" from="rotate_switch_timer" to="." method="_on_rotate_switch_timer_timeout"]
+
+[editable path="CharacterBody2D"]

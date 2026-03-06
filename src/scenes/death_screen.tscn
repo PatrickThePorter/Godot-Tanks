@@ -1,0 +1,97 @@
+[gd_scene format=3 uid="uid://cpl6vyrq8d4fh"]
+
+[ext_resource type="Script" uid="uid://c7fuq6thmhnjw" path="res://scripts/death_screen.gd" id="1_dwo6e"]
+[ext_resource type="LabelSettings" uid="uid://pds8xileemda" path="res://settings/new_label_settings.tres" id="1_uyutr"]
+
+[sub_resource type="Animation" id="Animation_itto5"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/Label2:label_settings:font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Color(1, 1, 1, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_uyutr"]
+resource_name = "womp_womp"
+length = 4.0
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:scale")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.33, 1.5),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(1e-05, 1e-05), Vector2(0.1, 0.1), Vector2(1, 1)]
+}
+tracks/1/type = "value"
+tracks/1/imported = false
+tracks/1/enabled = true
+tracks/1/path = NodePath("VBoxContainer/Label2:label_settings:font_color")
+tracks/1/interp = 1
+tracks/1/loop_wrap = true
+tracks/1/keys = {
+"times": PackedFloat32Array(0, 3.7, 3.9666667),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Color(1, 1, 1, 0), Color(1, 1, 1, 0), Color(1, 1, 1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_dwo6e"]
+_data = {
+&"RESET": SubResource("Animation_itto5"),
+&"womp_womp": SubResource("Animation_uyutr")
+}
+
+[sub_resource type="LabelSettings" id="LabelSettings_dwo6e"]
+font_size = 34
+font_color = Color(1, 1, 1, 0)
+
+[node name="death_screen" type="Control" unique_id=682730028]
+layout_mode = 3
+anchors_preset = 0
+scale = Vector2(1e-05, 1e-05)
+script = ExtResource("1_dwo6e")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=248730041]
+libraries/ = SubResource("AnimationLibrary_dwo6e")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=178596600]
+layout_mode = 1
+offset_right = 1274.0
+offset_bottom = 715.0
+alignment = 1
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1862861837]
+layout_mode = 2
+text = "YOU FAILED"
+label_settings = ExtResource("1_uyutr")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=1064539456]
+layout_mode = 2
+text = "dumbass"
+label_settings = SubResource("LabelSettings_dwo6e")
+horizontal_alignment = 1

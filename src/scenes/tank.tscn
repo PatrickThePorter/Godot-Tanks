@@ -1,0 +1,96 @@
+[gd_scene format=3 uid="uid://dr3qo8vh6yn67"]
+
+[ext_resource type="Texture2D" uid="uid://cckrtivgl05v0" path="res://sprites/player_tank_base.png" id="1_c4xvs"]
+[ext_resource type="Texture2D" uid="uid://cltsy1uigl475" path="res://sprites/tank_barrel.png" id="2_01nm4"]
+[ext_resource type="Script" uid="uid://cg2puwvw0urkp" path="res://scripts/tank.gd" id="3_01nm4"]
+[ext_resource type="Script" uid="uid://bu85dcr18si72" path="res://scenes/fire.gd" id="3_k4vtj"]
+[ext_resource type="PackedScene" uid="uid://bw6ddaadbyrpc" path="res://scenes/bullet.tscn" id="4_lj6hj"]
+[ext_resource type="PackedScene" uid="uid://0316kpbo0f7l" path="res://scenes/explosion.tscn" id="6_1ixom"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c4xvs"]
+size = Vector2(32, 48)
+
+[sub_resource type="Animation" id="Animation_1ixom"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(0, 0)]
+}
+
+[sub_resource type="Animation" id="Animation_5dv58"]
+resource_name = "kick_back"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.05, 1),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, 0), Vector2(0, 3), Vector2(0, 0)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_gpf2y"]
+_data = {
+&"RESET": SubResource("Animation_1ixom"),
+&"kick_back": SubResource("Animation_5dv58")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1ixom"]
+size = Vector2(54, 36)
+
+[node name="player_tank" type="CharacterBody2D" unique_id=1401195675 groups=["player"]]
+collision_mask = 21
+motion_mode = 1
+script = ExtResource("3_01nm4")
+speed = 75
+bullet_cooldown = 2.0
+
+[node name="tank_base" type="Sprite2D" parent="." unique_id=1082465409]
+rotation = 1.5707964
+texture = ExtResource("1_c4xvs")
+
+[node name="tank_collision" type="CollisionShape2D" parent="." unique_id=1592687736]
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_c4xvs")
+
+[node name="barrel" type="Node2D" parent="." unique_id=718137680]
+script = ExtResource("3_k4vtj")
+bullet = ExtResource("4_lj6hj")
+
+[node name="barrel_sprite" type="Sprite2D" parent="barrel" unique_id=857378896]
+scale = Vector2(1.5, 1.5)
+texture = ExtResource("2_01nm4")
+
+[node name="barrel_sprite_animator" type="AnimationPlayer" parent="barrel/barrel_sprite" unique_id=1538343575]
+libraries/ = SubResource("AnimationLibrary_gpf2y")
+
+[node name="output" type="Node2D" parent="barrel" unique_id=417486948]
+position = Vector2(0, -35)
+
+[node name="CPUParticles2D" parent="barrel/output" unique_id=551947658 instance=ExtResource("6_1ixom")]
+scale = Vector2(0.5, 0.5)
+emitting = false
+one_shot = true
+
+[node name="bullet_cooldown_timer" type="Timer" parent="." unique_id=773407151]
+one_shot = true
+
+[node name="hurtbox" type="Area2D" parent="." unique_id=409468714]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="hurtbox" unique_id=16260305]
+shape = SubResource("RectangleShape2D_1ixom")
+
+[connection signal="finished" from="barrel/output/CPUParticles2D" to="barrel" method="_on_cpu_particles_2d_finished"]
+[connection signal="body_entered" from="hurtbox" to="." method="_on_hurtbox_body_entered"]

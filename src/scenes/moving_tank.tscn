@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://bc3ra7kk3f7i5"]
+
+[ext_resource type="Script" uid="uid://deijldtn0x58c" path="res://scripts/moving_tank.gd" id="1_1sglr"]
+[ext_resource type="PackedScene" uid="uid://dr3qo8vh6yn67" path="res://scenes/tank.tscn" id="1_tcl1y"]
+[ext_resource type="Shader" uid="uid://jsi6ylsi4men" path="res://shaders/grayscale.gdshader" id="3_e8dgo"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_36h6p"]
+shader = ExtResource("3_e8dgo")
+shader_parameter/weighted = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_e8dgo"]
+shader = ExtResource("3_e8dgo")
+shader_parameter/weighted = true
+
+[node name="moving_tank" type="Node2D" unique_id=76912931]
+script = ExtResource("1_1sglr")
+
+[node name="player_tank" parent="." unique_id=1401195675 instance=ExtResource("1_tcl1y")]
+wall_min_slide_angle = 0.0
+safe_margin = 0.001
+speed = 60
+tank_type = 3
+
+[node name="tank_base" parent="player_tank" index="0" unique_id=1082465409]
+material = SubResource("ShaderMaterial_36h6p")
+
+[node name="barrel_sprite" parent="player_tank/barrel" parent_id_path=PackedInt32Array(1401195675, 718137680) index="0" unique_id=857378896]
+material = SubResource("ShaderMaterial_e8dgo")
+
+[node name="NavigationAgent2D" type="NavigationAgent2D" parent="player_tank" unique_id=259271206]
+path_desired_distance = 2.0
+target_desired_distance = 2.0
+path_max_distance = 1000.0
+path_postprocessing = 2
+simplify_path = true
+avoidance_enabled = true
+radius = 20.0
+time_horizon_agents = 0.0
+max_speed = 500.0
+
+[node name="NavTimer" type="Timer" parent="." unique_id=410989832]
+wait_time = 0.3
+autostart = true
+
+[node name="FireTimer" type="Timer" parent="." unique_id=883557879]
+wait_time = 4.0
+autostart = true
+
+[connection signal="timeout" from="NavTimer" to="." method="_on_nav_timer_timeout"]
+[connection signal="timeout" from="FireTimer" to="." method="_on_fire_timer_timeout"]
+
+[editable path="player_tank"]

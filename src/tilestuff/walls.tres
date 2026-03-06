@@ -1,0 +1,255 @@
+[gd_resource type="TileSet" format=3 uid="uid://cep2axktpu717"]
+
+[ext_resource type="Texture2D" uid="uid://doe8sqw84650h" path="res://tilestuff/Walls.png" id="1_8uapj"]
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_jaudf"]
+polygon = PackedVector2Array(-8, -8, 8, -8, 8, -3, -3, -3, -3, 8, -8, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_fvnk2"]
+polygon = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_y2gh2"]
+polygon = PackedVector2Array(3, -3, 8, -3, 8, -8, 3, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_b8amg"]
+polygon = PackedVector2Array(-3, -8, -8, -8, -8, 8, -3, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_chd22"]
+polygon = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_736tr"]
+polygon = PackedVector2Array(-3, -8, -8, -8, -8, 8, -3, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_mlr1r"]
+polygon = PackedVector2Array(3, -8, 8, -8, 8, 8, 3, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_4kdjo"]
+polygon = PackedVector2Array(3, -8, 8, -8, 8, -3, 3, -3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_d55v7"]
+polygon = PackedVector2Array(-8, -8, -3, -8, -3, 3, 8, 3, 8, 8, -8, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_c25bi"]
+polygon = PackedVector2Array(-8, -3, 8, -3, 8, -8, -8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_r35i4"]
+polygon = PackedVector2Array(-8, 3, -8, 8, -3, 8, -3, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_0sibe"]
+polygon = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_ndwi1"]
+polygon = PackedVector2Array(-3, -8, -8, -8, -8, -3, -3, -3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_a6sc2"]
+polygon = PackedVector2Array(3, -8, 8, -8, 8, -3, 3, -3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_nc4bu"]
+polygon = PackedVector2Array(-8, 3, -8, 8, -3, 8, -3, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_i5k42"]
+polygon = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_cehog"]
+polygon = PackedVector2Array(-3, -8, -3, 3, 3, 3, 3, -8, 8, -8, 8, 8, -8, 8, -8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_vxps7"]
+polygon = PackedVector2Array(-8, -8, -8, -3, -3, -3, -3, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_63fjn"]
+polygon = PackedVector2Array(3, -8, 3, -3, 8, -3, 8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_o7nqx"]
+polygon = PackedVector2Array(-8, 3, -8, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_776mk"]
+polygon = PackedVector2Array(-8, -3, 8, -3, 8, -8, -8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_v8f3f"]
+polygon = PackedVector2Array(-8, 3, -8, 8, 8, 8, 8, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_5d447"]
+polygon = PackedVector2Array(-8, -3, 3, -3, 3, 3, -8, 3, -8, 8, 8, 8, 8, -8, -8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_g5a3h"]
+polygon = PackedVector2Array(-8, -8, -8, 8, 8, 8, 8, -8, 3, -3, 3, 3, -3, 3, -3, -3, 3, -3, 8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_s0rru"]
+polygon = PackedVector2Array(8, -3, -3, -3, -3, 3, 8, 3, 8, 8, -8, 8, -8, -8, 8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_8lae7"]
+polygon = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_yfaja"]
+polygon = PackedVector2Array(3, 8, 8, 8, 8, -8, -8, -8, -8, -3, 3, -3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_rfmvo"]
+polygon = PackedVector2Array(3, -8, 3, 8, 8, 8, 8, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_qt5ri"]
+polygon = PackedVector2Array(-8, -8, -8, -3, -3, -3, -3, -8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_j37fe"]
+polygon = PackedVector2Array(-8, 3, -8, 8, -3, 8, -3, 3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_qavao"]
+polygon = PackedVector2Array(-3, 8, -3, -3, 3, -3, 3, 8, 8, 8, 8, -8, -8, -8, -8, 8)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_1t6si"]
+polygon = PackedVector2Array(-3, -8, -8, -8, -8, -3, -3, -3)
+
+[sub_resource type="OccluderPolygon2D" id="OccluderPolygon2D_gck3d"]
+polygon = PackedVector2Array(3, -8, 8, -8, 8, 8, -8, 8, -8, 3, 3, 3)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8xu7q"]
+texture = ExtResource("1_8uapj")
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+0:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_jaudf")
+0:0/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_fvnk2")
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 8, -8, -8, 8, -8, 8, -3, -3, -3, -3, 8)
+0:0/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_c25bi")
+1:0/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_r35i4")
+1:0/0/occlusion_layer_0/polygon_2/polygon = SubResource("OccluderPolygon2D_0sibe")
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3)
+1:0/0/physics_layer_0/polygon_1/points = PackedVector2Array(-8, -3, 8, -3, 8, -8, -8, -8)
+1:0/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -8, 8, -3, 8, -3, 3)
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_776mk")
+2:0/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_v8f3f")
+2:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3, -8, -3.0139713)
+2:0/0/physics_layer_0/polygon_1/points = PackedVector2Array(-4, 3, -4, 8, 8, 8, 8, 3)
+2:0/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+3:0/0 = 0
+3:0/0/terrain_set = 0
+3:0/0/terrain = 0
+3:0/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_8lae7")
+3:0/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_yfaja")
+3:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, -3, -8, -3.0139713)
+3:0/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, -4, 3, 8, 8, 8, 8, 3, 8, -4)
+3:0/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_y2gh2")
+0:1/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_b8amg")
+0:1/0/occlusion_layer_0/polygon_2/polygon = SubResource("OccluderPolygon2D_chd22")
+0:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, -8, 3)
+0:1/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+0:1/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+0:1/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, -3, 8, -3, 8, -8, 3, -8)
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_ndwi1")
+1:1/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_a6sc2")
+1:1/0/occlusion_layer_0/polygon_2/polygon = SubResource("OccluderPolygon2D_nc4bu")
+1:1/0/occlusion_layer_0/polygon_3/polygon = SubResource("OccluderPolygon2D_i5k42")
+1:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, -3, -8, -3.0139713)
+1:1/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+1:1/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+1:1/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, -3, 8, -3, 8, -8, 3, -8)
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_5d447")
+2:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 3, -8, 3, -3, -8, -3.0139713)
+2:1/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, -8, 3, 8, 8, 8, 8, 3, 8, -8)
+2:1/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, 3, 3, 3, 8, -8, 8)
+3:1/0 = 0
+3:1/0/terrain_set = 0
+3:1/0/terrain = 0
+3:1/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_rfmvo")
+3:1/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_qt5ri")
+3:1/0/occlusion_layer_0/polygon_2/polygon = SubResource("OccluderPolygon2D_j37fe")
+3:1/0/physics_layer_0/polygon_0/points = PackedVector2Array(3, -8, 3, 8, 8, 8, 8, -8)
+3:1/0/physics_layer_0/polygon_1/points = PackedVector2Array(-8, -3, -3, -3, -3, -8, -8, -8)
+3:1/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -8, 8, -3, 8, -3, 3)
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_736tr")
+0:2/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_mlr1r")
+0:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, -8, 3)
+0:2/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+0:2/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+0:2/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, 4, 8, 4, 8, -8, 3, -8)
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_cehog")
+1:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, -8, 3)
+1:2/0/physics_layer_0/polygon_1/points = PackedVector2Array(-4, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+1:2/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, 3, 8, -8, 8)
+1:2/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, 4, 8, 4, 8, -8, 3, -8)
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_g5a3h")
+2:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, -8, 3)
+2:2/0/physics_layer_0/polygon_1/points = PackedVector2Array(-4, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+2:2/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, 3, 8, -8, 8)
+2:2/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, 4, 8, 4, 8, -8, 3, -8)
+2:2/0/physics_layer_0/polygon_4/points = PackedVector2Array(-3, -3, -3, -8, 3, -8, 3, -3)
+3:2/0 = 0
+3:2/0/terrain_set = 0
+3:2/0/terrain = 0
+3:2/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_qavao")
+3:2/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, -8, 3)
+3:2/0/physics_layer_0/polygon_1/points = PackedVector2Array(3, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+3:2/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, -3, 8, -8, 8)
+3:2/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, 4, 8, 4, 8, -8, 3, -8)
+3:2/0/physics_layer_0/polygon_4/points = PackedVector2Array(-3, -3, -3, -8, 3, -8, 3, -3)
+0:3/0 = 0
+0:3/0/terrain_set = 0
+0:3/0/terrain = 0
+0:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_4kdjo")
+0:3/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_d55v7")
+0:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(3, -8, 3, -3, 8, -3, 8, -8)
+0:3/0/physics_layer_0/polygon_1/points = PackedVector2Array(-8, -8, -3, -8, -3, 3, 8, 3, 8, 8, -8, 8)
+1:3/0 = 0
+1:3/0/terrain_set = 0
+1:3/0/terrain = 0
+1:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_vxps7")
+1:3/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_63fjn")
+1:3/0/occlusion_layer_0/polygon_2/polygon = SubResource("OccluderPolygon2D_o7nqx")
+1:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(3, -3, 8, -3, 8, -8, 3, -8)
+1:3/0/physics_layer_0/polygon_1/points = PackedVector2Array(-8, 3, -8, 8, 8, 8, 8, 3)
+1:3/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, -8, -8, -3, -3, -3, -3, -8)
+2:3/0 = 0
+2:3/0/terrain_set = 0
+2:3/0/terrain = 0
+2:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_s0rru")
+2:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, 4, -8, 4)
+2:3/0/physics_layer_0/polygon_1/points = PackedVector2Array(-4, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+2:3/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, 5, 8, -8, 8)
+2:3/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, -3, 8, -3, 8, -8, 3, -8)
+2:3/0/physics_layer_0/polygon_4/points = PackedVector2Array(-3, -3, -3, -8, -3, -8, -3, -5)
+2:3/0/physics_layer_0/polygon_5/points = PackedVector2Array(-3, -8, 3, -8, 3, -3, -3, -3)
+3:3/0 = 0
+3:3/0/terrain_set = 0
+3:3/0/terrain = 0
+3:3/0/occlusion_layer_0/polygon_0/polygon = SubResource("OccluderPolygon2D_1t6si")
+3:3/0/occlusion_layer_0/polygon_1/polygon = SubResource("OccluderPolygon2D_gck3d")
+3:3/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, -3, -8, -3, -3, -8, -3)
+3:3/0/physics_layer_0/polygon_1/points = PackedVector2Array(-4, 3, 3, 8, 8, 8, 8, 3, 8, 3)
+3:3/0/physics_layer_0/polygon_2/points = PackedVector2Array(-8, 3, -3, 3, 5, 8, -8, 8)
+3:3/0/physics_layer_0/polygon_3/points = PackedVector2Array(3, 4, 8, 4, 8, -8, 3, -8)
+3:3/0/physics_layer_0/polygon_4/points = PackedVector2Array(-3, -3, -3, -8, -3, -8, -3, -3)
+
+[resource]
+occlusion_layer_0/light_mask = 1
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 15
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Walls"
+terrain_set_0/terrain_0/color = Color(1, 0, 0, 1)
+navigation_layer_0/layers = 1
+sources/0 = SubResource("TileSetAtlasSource_8xu7q")

@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://c051lk1gpdsc6"]
+
+[ext_resource type="Script" uid="uid://dqtrw8binb6kp" path="res://scripts/level_ui.gd" id="1_exbfu"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_ktpb8"]
+font_size = 44
+font_color = Color(4.1392445e-06, 0.7614401, 0.6430493, 1)
+outline_size = 3
+
+[node name="level_ui" type="Control" unique_id=594406017]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_exbfu")
+
+[node name="Label" type="Label" parent="." unique_id=964240577]
+layout_mode = 0
+offset_right = 1911.0
+offset_bottom = 274.0
+text = "Enemies Killed: Null"
+label_settings = SubResource("LabelSettings_ktpb8")
